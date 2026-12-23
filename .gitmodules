@@ -4,8 +4,9 @@
 	shallow = true
 [submodule "lib/vinecopulib"]
 	path = lib/vinecopulib
-  url = https://github.com/vinecopulib/vinecopulib.git
+	url = https://github.com/PlayerPlanet/vinecopulib.git
 	shallow = true
+	branch = perf/tll-v1.0.1
 [submodule "lib/kde1d"]
 	path = lib/kde1d
 	url = https://github.com/vinecopulib/kde1d-cpp
